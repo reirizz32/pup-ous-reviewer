@@ -505,6 +505,9 @@ video {
   h1, h2, h3, h4, .font-display {
     font-family: 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif;
   }
+.invisible {
+  visibility: hidden;
+}
 .fixed {
   position: fixed;
 }
